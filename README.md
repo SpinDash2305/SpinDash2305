@@ -1,8 +1,8 @@
 - 👋 Hi, I’m SP1N!
-- 👀 I’m interested in stuff like SCP, Murder Drones and Team Fortress 2
+- 👀 I’m interested in stuff like SCP, Half-Life, Murder Drones and Team Fortress 2
 - 🌱 I’m currently learning Unity C#
 - 💞️ I’m looking to collaborate on basically stuff relating to Unity or Blender
-- 📫 How to reach me: discord. Same username.
+- 📫 How to reach me: You don't (lol).
 - 😄 Pronouns: He/Him (for now)
 - ⚡ Fun fact: I'm always lookin for new ways to make my code less janky
 
